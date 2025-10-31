@@ -19,4 +19,4 @@ These stats represent my dedication and growth as a soccer player striving to re
 ## 🙏 Thank You for Reading!
 Learn more about me below
 
-[Learn more about Cristiano Ronaldo](https://www.LearnmoreaboutCristianoRonaldo.com)
+[Learn more about Cristiano Ronaldo](https://www.google.com/webhp?ddllb=1&doodle=389734636&ved=0ahUKEwjIkuPP4M6QAxW4D1kFHTnNJwcQPQgB&safe=active&ssui=on&zx=1761924603840&no_sw_cr=1)
